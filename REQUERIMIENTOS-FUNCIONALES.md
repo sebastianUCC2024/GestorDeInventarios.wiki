@@ -22,3 +22,30 @@
 ### 9. El sistema debe generar alertas automáticas cuando un producto esté por debajo del nivel mínimo de stock. 
 
 ### 10. El sistema debe permitir realizar búsquedas y filtrado de productos por nombre, código o categoría. 
+
+
+## GESTION DE PROVEEDORES 
+
+### 11. El sistema debe permitir registrar, editar y eliminar proveedores. 
+
+### 12. El sistema debe permitir asociar productos con sus proveedores correspondientes. 
+
+### 13. El sistema debe permitir consultar el historial de compras a un proveedor. 
+
+
+## USUARIOS Y SEGURIDAD 
+
+### 14. El sistema debe permitir crear usuarios con diferentes roles (administrador, empleado, auditor, etc.). 
+
+### 15. El sistema debe requerir inicio de sesión con usuario y contraseña. 
+
+### 16.El sistema debe registrar las acciones de los usuarios (auditoría básica: quién agregó, modificó o eliminó un producto). 
+
+ 
+## REPORTES Y EXPORTACION 
+
+### 17. El sistema debe permitir generar reportes en PDF o Excel. 
+
+### 18. El sistema debe permitir visualizar gráficos estadísticos sobre el inventario (productos más vendidos, stock más bajo, etc.). 
+
+ 
