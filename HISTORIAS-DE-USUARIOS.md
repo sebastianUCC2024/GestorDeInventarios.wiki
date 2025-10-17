@@ -1,2 +1,1 @@
-## HU-01: **Registro de productos en el inventario**
-Como administrador del almacén, quiero registrar nuevos productos con su información completa (nombre, código, descripción, precio, categoría, proveedor, cantidad y unidad de medida), para mantener un control preciso y actualizado de los artículos disponibles en el sistema de inventario.
+
