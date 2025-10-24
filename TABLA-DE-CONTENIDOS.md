@@ -1,1 +1,16 @@
-Welcome to the GestorDeInventarios wiki!
+## Tabla de Contenidos
+
+- [Requerimientos Funcionales](#requerimientos-funcionales)
+  - [1. Gestión de Productos](#1-gestion-de-productos)
+  - [2. Control de Inventario](#2-control-de-inventario)
+  - [3. Gestión de Proveedores](#3-gestion-de-proveedores)
+  - [4. Usuarios y Seguridad](#4-usuarios-y-seguridad)
+  - [5. Reportes y Exportación](#5-reportes-y-exportacion)
+  - [6. Notificaciones y Configuración (Opcional)](#6-notificaciones-y-configuracion-opcional)
+- [Requerimientos No Funcionales](#requerimientos-no-funcionales)
+  - [1. Rendimiento y Disponibilidad](#1-rendimiento-y-disponibilidad)
+  - [2. Seguridad](#2-seguridad)
+  - [3. Usabilidad](#3-usabilidad)
+  - [4. Mantenibilidad](#4-mantenibilidad)
+  - [5. Escalabilidad](#5-escalabilidad)
+  - [6. Respaldo y Recuperación](#6-respaldo-y-recuperacion)
