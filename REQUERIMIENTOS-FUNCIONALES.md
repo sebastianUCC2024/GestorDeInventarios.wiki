@@ -32,7 +32,7 @@
 
 ## 4. Usuarios y Seguridad
 
-- **RF14.** El sistema debe permitir **crear y gestionar usuarios** con diferentes roles, tales como: administrador, empleado y auditor, cada uno con distintos niveles de permisos y accesos.  
+- **RF14.** El sistema debe permitir **crear y gestionar usuarios** con diferentes roles, tales como: auxiliar de bodega, jefe de bodega y supervisor, cada uno con distintos niveles de permisos y accesos.  
 - **RF15.** El sistema debe requerir un **inicio de sesión** mediante usuario y contraseña válidos para acceder a las funcionalidades internas.  
 - **RF16.** El sistema debe registrar en un **log de auditoría** todas las acciones relevantes de los usuarios (creación, modificación o eliminación de productos, proveedores o movimientos).  
 
