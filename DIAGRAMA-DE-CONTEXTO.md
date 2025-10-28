@@ -1,1 +1,1 @@
-<img width="2994" height="1302" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/d142348a-31c7-4aaa-97ba-df188e86bc77" />
+<img width="835" height="340" alt="image" src="https://github.com/user-attachments/assets/7894cde4-cb79-4bbb-99c5-6c6792132877" />
